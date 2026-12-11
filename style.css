@@ -130,7 +130,7 @@ h1 {
   }
 }
 
-@media (max-height: 599px) {
+@media (max-height: 399px) {
   #landscape2 {
     display: flex;
   }
