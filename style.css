@@ -129,7 +129,7 @@ h1 {
   #landscape {
     display: flex;
   }
-  #colorpalette {
+  #colorpalette,  h1, button {
      display: none;
   }
 }
@@ -137,5 +137,9 @@ h1 {
 @media (max-height: 399px) {
   #landscape2 {
     display: flex;
+  }
+    
+  #colorpalette,  h1, button {
+     display: none;
   }
 }
