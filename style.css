@@ -1,0 +1,102 @@
+:root {
+    --color-1: #ffffff;
+    --color-2: #ffffff;
+    --color-3: #ffffff;
+    --color-4: #ffffff;
+    --color-5: #ffffff;
+    --color-6: #ffffff;
+}
+
+* {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#colorpalette {
+    background-color: #babbaa;
+    width: 80vw;
+    border-radius: 20px;
+    height: 50vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#colorpalette div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.5em;
+    width: 10vw;
+}
+
+#colorpalette div div {
+    width: 7vw;
+    border: 5px solid #5d5e53;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    height: 25vh;
+}
+
+#color1 {
+    background-color: var(--color-1);
+}
+
+#color2 {
+    background-color: var(--color-2);
+}
+
+#color3 {
+    background-color: var(--color-3);
+}
+
+#color4 {
+    background-color: var(--color-4);
+}
+
+#color5 {
+    background-color: var(--color-5);
+}
+
+#color6 {
+    background-color: var(--color-6);
+}
+
+h1 {
+    margin-top: 4vh;
+    margin-bottom: 6vh;
+}
+
+#colorpalette div button {
+    border: none;
+    width: 7vw;
+    margin-top: 1em;
+    border-radius: 5px;
+    height: 2em;
+    background-color: #dedfcd;
+}
+
+#colorpalette div button:active {
+    background-color: #cecfc6;
+}
+
+#shapalette {
+    border: none;
+    font-size: 2em;
+    margin-top: 1em;
+    background-color: #cccf96;
+    padding: 15px;
+    width: 80vw;
+    border-radius: 20px;
+}
+
+#shapalette:active {
+    background-color: #c9cca9;
+}

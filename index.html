@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colour Palette Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>  
+    <h1>Colour Palette Generator</h1>
+    <div id="colorpalette">
+        <div>
+            <div id="color1"></div>
+            <h4 id="hex1">#FFFFFF</h4>
+            <button onclick="toggleLock(1)" id="btn1">Lock</button>
+        </div>
+        <div>
+            <div id="color2"></div>
+            <h4 id="hex2">#FFFFFF</h4>
+            <button onclick="toggleLock(2)" id="btn2">Lock</button>
+        </div>
+        <div>
+            <div id="color3"></div>
+            <h4 id="hex3">#FFFFFF</h4>
+            <button onclick="toggleLock(3)" id="btn3">Lock</button>
+        </div>
+        <div>
+            <div id="color4"></div>
+            <h4 id="hex4">#FFFFFF</h4>
+            <button onclick="toggleLock(4)" id="btn4">Lock</button>
+        </div>
+        <div>
+            <div id="color5"></div>
+            <h4 id="hex5">#FFFFFF</h4>
+            <button onclick="toggleLock(5)" id="btn5">Lock</button>
+        </div>
+        <div>
+            <div id="color6"></div>
+            <h4 id="hex6">#FFFFFF</h4>
+            <button onclick="toggleLock(6)" id="btn6">Lock</button>
+        </div>
+    </div>
+    <button id="shapalette" onclick="shuffleColors()">Shuffle colour palette</button>
+    <button id="shapalette" onclick="copyColors()">Copy colour palette</button>
+    <script src="script.js"></script>
+</body>
+</html>
