@@ -100,3 +100,38 @@ h1 {
 #shapalette:active {
     background-color: #c9cca9;
 }
+
+#landscape {
+    position: fixed;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 4em;
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffffff;
+}
+#landscape2 {
+    position: fixed;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 4em;
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffffff;
+}
+
+@media (max-width: 1149px) {
+  #landscape {
+    display: flex;
+  }
+}
+
+@media (max-height: 599px) {
+  #landscape2 {
+    display: flex;
+  }
+}
