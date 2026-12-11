@@ -88,7 +88,7 @@ h1 {
     background-color: #cecfc6;
 }
 
-#shapalette {
+.shapalette {
     border: none;
     font-size: 2em;
     margin-top: 1em;
@@ -98,7 +98,7 @@ h1 {
     border-radius: 20px;
 }
 
-#shapalette:active {
+.shapalette:active {
     background-color: #c9cca9;
 }
 
