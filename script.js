@@ -134,13 +134,14 @@ function unlockColors() {
     lock3 = false;
     lock4 = false;
     lock5 = false;
-    lock6 = false
-    btn1.textContent = "Lock"
-    btn2.textContent = "Lock"
-    btn3.textContent = "Lock"
-    btn4.textContent = "Lock"
-    btn5.textContent = "Lock"
-    btn6.textContent = "Lock"
+    lock6 = false;
+    btn1.textContent = "Lock";
+    btn2.textContent = "Lock";
+    btn3.textContent = "Lock";
+    btn4.textContent = "Lock";
+    btn5.textContent = "Lock";
+    btn6.textContent = "Lock";
+}
  
 function copyColors() {
     navigator.clipboard.writeText("Colour palette: " + hex1.textContent + ", " + hex2.textContent + ", " + hex3.textContent + ", " + hex4.textContent + ", " + hex5.textContent + ", " + hex6.textContent).catch(() => window.alert("Failed to copy"));
