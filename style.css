@@ -91,9 +91,9 @@ h1 {
 .shapalette {
     border: none;
     font-size: 1em;
-    margin-top: 0.2em;
+    margin-top: 0.5em;
     background-color: #cccf96;
-    padding: 15px;
+    padding: 5px;
     width: 80vw;
     border-radius: 20px;
 }
