@@ -44,7 +44,7 @@ body {
     margin-bottom: 10px;
     border-radius: 15px;
     height: 25vh;
-    transition: 0.25s all;
+    transition: 0.25s background-color;
 }
 
 #color1 {
